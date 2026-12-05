@@ -14,15 +14,31 @@ XAuth Ecosystem is a comprehensive authentication and identity management soluti
 - Providing flexible APIs and libraries for developers to build upon.
 - Sharing tools and knowledge to empower server owners worldwide.
 
-## Featured Projects
+## Core Projects
 
-- [**XAuth**](https://github.com/xauth-ecosystem/XAuth) — The foundation of our ecosystem: a modern, extensible authentication plugin for PocketMine-MP with two-factor authentication and advanced security features.
-- [**CaptchaLogin**](https://github.com/xauth-ecosystem/CaptchaLogin) — Adds an extra layer of verification using CAPTCHA challenges to prevent automated attacks.
-- [**XAuthConnect**](https://github.com/xauth-ecosystem/XAuthConnect) — An OAuth2 server with OpenID Connect that runs directly on your game server and connects custom platforms with player accounts.
-- [**League OAuth2 Integration**](https://github.com/xauth-ecosystem/oauth2-xauthconnect) — A custom OAuth2 client library built on [thephpleague/oauth2-client](https://github.com/thephpleague/oauth2-client) for integrating with XAuthConnect.
-- [**Demo Client**](https://github.com/xauth-ecosystem/xauthconnect-php-demo-client) — A reference implementation of XAuthConnect integration using the League library.
-- [**Discord Role Bot**](https://github.com/xauth-ecosystem/discord-xauth-integration) — A JavaScript Discord bot that assigns roles automatically based on linked Minecraft accounts.
-- [**NamelessMC Module**](https://github.com/xauth-ecosystem/namelessmc-xauthconnect-module) — Adds "Sign in with XAuthConnect" to NamelessMC websites.
+### Authentication & Security
+- [**XAuth**](https://github.com/xauth-ecosystem/XAuth)  
+  The foundation of our ecosystem — a modern, extensible authentication plugin for PocketMine-MP that controls user authorization flow with support for two-factor authentication and advanced security features.
+
+- [**CaptchaLogin**](https://github.com/xauth-ecosystem/CaptchaLogin)  
+  Adds an extra layer of verification using CAPTCHA challenges to prevent automated attacks and enhance account security.
+
+### Identity Federation
+- [**XAuthConnect**](https://github.com/xauth-ecosystem/XAuthConnect)  
+  OAuth2 server with OpenID Connect implementation that runs directly on your game server. Enables server owners to connect custom platforms and services with player accounts through industry-standard authentication protocols.
+
+### Supporting Tools & Libraries
+- [**League OAuth2 Integration**](https://github.com/xauth-ecosystem/oauth2-xauthconnect)  
+  Custom OAuth2 client library built on top of [thephpleague/oauth2-client](https://github.com/thephpleague/oauth2-client), designed specifically for integrating with XAuthConnect's OAuth2 server.
+
+- [**Demo Client**](https://github.com/xauth-ecosystem/xauthconnect-php-demo-client)  
+  Reference implementation showcasing how to integrate with XAuthConnect using the League library.
+
+- [**Discord Role Bot**](https://github.com/xauth-ecosystem/discord-xauth-integration)  
+  JavaScript-based Discord bot for automatic role assignment based on linked Minecraft accounts.
+
+- [**NamelessMC Module**](https://github.com/xauth-ecosystem/namelessmc-xauthconnect-module)  
+  Forum integration module that adds "Sign in with XAuthConnect" functionality to NamelessMC websites.
 
 ## Contact
 
